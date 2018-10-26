@@ -1,5 +1,5 @@
-# # Projet Java : Zéro Déchet
-# # Cahier des Charges 
+# Projet Java : Zéro Déchet
+# Cahier des Charges 
 					
 Zita Almásy de Zsadány - Aymeric Ponjee - Sébastien Raemdonck
  26 Octobre 2018
