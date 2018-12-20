@@ -1,12 +1,12 @@
 A Re- travailler : 
 
 - Trouver une autre interaction avec l'utilisateur (pas juste/autre qu'un cliqué et que la mission soit ok)
-(ex : un #zérodechet dans l'appli qui collecterait les photos des utilisateurs montrant ce qu'ils ont reussi à faire (implémenter dans leur vie quotidienne). 
+(ex : un #zérodechet dans l'appli qui collecterait les photos des utilisateurs montrant ce qu'ils ont reussi à faire (implémenter dans leur vie quotidienne).  ...
 - Faire un Junit autre
 
 - Pouvoir mettre une mission en attente
 
-- UML mettre a jour ! !!! 
+- UML mettre a jour ! !!! VDD
 
 - Mettre des threads … essayer d’en implementer
 
@@ -16,7 +16,7 @@ A Re- travailler :
 
 - Javadoc mettre a jour et documenter
 
-- Mission personnalisée ?
+- Mission personnalisée ? 
 
 
 
