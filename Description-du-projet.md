@@ -1,8 +1,10 @@
-Description du Projet
-Projet Java : Zéro Déchet
-Groupe 16 
+Description du Projet 
+***
 
-					
+Projet Java : Zéro Déchet
+***
+Groupe 16 
+***					
 Zita Almásy de Zsadány - Aymeric Ponjée - Sébastien Raemdonck
  26 Octobre 2018
 
